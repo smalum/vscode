@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.2.62 — 2026-12-01
+
+- Cap Preview SVG cache with an LRU (64 entries) and clear it on deactivate so long editing sessions do not retain unbounded SVGs in the extension host (BUG-3016).
+- Pin `@vscode/vsce` and `ovsx` in `devDependencies` and package via local `vsce` (BUG-2994).
+
 ## 0.2.61 — 2026-11-26
 
 - New extension icon: brand tile with the «hare» mark (SM-2900 / ENH-2899).

@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+## 0.2.63 — 2026-12-04
+
+- Rebuild Preview against current `@smalum/core` + `@smalum/render` (parity with SPA / host SVG):
+  - BPMN store ports on Camunda contour, not AABB (BUG-3121).
+  - BPMN chronology: handshake columns, shared sink, catch/end deconflict (ENH-3129).
+  - Compact default PlantUML state lifecycle layout (BUG-3163).
+  - Wrap long activity decision labels in host SVG (BUG-3165).
+  - Wrap BPMN annotation text to shape width in host SVG (BUG-3173).
+  - Ignore overlay `w`/`h` for fixed-size glyphs on load (BUG-3176).
+  - BPMN label quotes / second-pass message parse (BUG-3181 / BUG-2972 / BUG-2970).
+
 ## 0.2.62 — 2026-12-01
 
 - Cap Preview SVG cache with an LRU (64 entries) and clear it on deactivate so long editing sessions do not retain unbounded SVGs in the extension host (BUG-3016).

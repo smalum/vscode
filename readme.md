@@ -54,6 +54,8 @@ Full canvas, cloud, and guest editor live on [app.smalum.io](https://app.smalum.
 
 ## Install
 
+The public mirrors are release mirrors: they contain prebuilt bundles, not the source build tree. Install a packaged release using the steps below; build and packaging commands run in the Smalum monorepo.
+
 From the VS Code / Cursor Marketplace: **Smalum Preview** (`Smalum.smalum`).  
 Cursor / VSCodium: Open VSX `smalum.smalum`.  
 Or a `.vsix` from the downloads page on [smalum.io](https://smalum.io).

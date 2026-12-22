@@ -4,6 +4,7 @@ body {
   --smalum-frame-fill: #f3f5f7;
   --smalum-c4-frame-fill: #e8f3fa;
   --smalum-node-bg: #fff;
+  --smalum-highlight-soft: #e0f7fa;
   --smalum-node-cube-top: #f1f3f5;
   --smalum-node-cube-side: #e4e8ec;
   --smalum-stroke: #2c3e50;
@@ -17,6 +18,7 @@ body.vscode-dark {
   --smalum-frame-fill: #1a2430;
   --smalum-c4-frame-fill: #1a3040;
   --smalum-node-bg: #1c2734;
+  --smalum-highlight-soft: #14323c;
   --smalum-node-cube-top: #192430;
   --smalum-node-cube-side: #141c26;
   --smalum-stroke: #c5d0da;
@@ -31,6 +33,7 @@ body.vscode-high-contrast-light {
   --smalum-frame-fill: var(--vscode-editor-background);
   --smalum-c4-frame-fill: var(--vscode-editor-background);
   --smalum-node-bg: var(--vscode-editor-background);
+  --smalum-highlight-soft: var(--vscode-editor-background);
   --smalum-node-cube-top: var(--vscode-editor-background);
   --smalum-node-cube-side: var(--vscode-editor-background);
   --smalum-stroke: var(--vscode-editor-foreground);

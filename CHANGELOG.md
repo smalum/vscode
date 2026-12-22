@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+## 0.2.64 — 2026-12-21
+
+- Opaque referral invite and a single SVG scrub in Preview (BUG-3442 / BUG-3444).
+- Preview stays current and handles a refused browser open (BUG-3572 / BUG-3571).
+- Mirror manifest separated from the monorepo build (ENH-3573).
+- Rebuild against current `@smalum/core` + `@smalum/render` (changes since 2026-12-04):
+  - Class/ER/sequence header band in host SVG matches the canvas; textFit ignores the class-head AABB (BUG-3386).
+  - Structural SVG scrub of the rendered output (ENH-3569 / BUG-3568).
+  - Mandatory WARNING on the second line of the `SM:` overlay on reconcile (BUG-3559); islands lint for Mermaid C4, flowchart, struct and IDEF1X/IDEF3 (BUG-3558 / BUG-3560 / BUG-3561 / BUG-3562).
+  - Struct auto-layout uses a tree for rooted forests (BUG-3189).
+  - Keep alignment spaces in native flow labels; leading spaces after target/«:» do not wrap the label (BUG-3505).
+  - Do not let MCP write a soft-pin seat into the `SM:` overlay (BUG-3406).
+  - Double-click on a link edits only the clicked edge (BUG-3498).
+  - C4: straighten links along an available axis (BUG-3590), more readable fresh flat/nested/star layouts with label room (ENH-3591), faster dense open — A* grid stamped by AABB, first hop split by frames (BUG-3672).
+  - Orthogonal routes: keep a clean auto-route on small moves (ENH-3588), repair cut automatic routes locally, distinguish pinned seats from automatic locks (ENH-3589).
+  - DFD: keep a straight link when rounding the overlay (BUG-3606); edit the selected flow and keep the canvas label current (BUG-3629).
+  - Mermaid subgraph captions stay inside their frames; C4 boundary captions unchanged (BUG-3607).
+  - Activity `while` guard evaluated on every iteration (BUG-3713).
+  - BPMN: reject XOR branches with a single task target (BUG-3760).
+
 ## 0.2.63 — 2026-12-04
 
 - Rebuild Preview against current `@smalum/core` + `@smalum/render` (parity with SPA / host SVG):

@@ -54,6 +54,8 @@ C -> S: запрос
 
 ## Установка
 
+Публичные зеркала хранят готовые сборки, а не дерево исходников для сборки. Установите готовый релиз по инструкции ниже; сборка и упаковка выполняются в монорепозитории Smalum.
+
 Из VS Code / Cursor Marketplace: **Smalum Preview** (`Smalum.smalum`).  
 Cursor / VSCodium: Open VSX `smalum.smalum`.  
 Или `.vsix` со страницы загрузок на [smalum.io](https://smalum.io).
